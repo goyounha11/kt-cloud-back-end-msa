@@ -1,0 +1,6 @@
+rootProject.name = 'kt-cloud-back-end-msa'
+
+include 'shopping-gateway'
+include 'shopping-eureka'
+include 'user'
+include 'auth'

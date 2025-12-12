@@ -1,0 +1,12 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: auth
+  data:
+    redis:
+      ssl:
+        enabled: true
+      cluster:
+        nodes: ${redis.host:localhost:6379}
+        max-redirects: 3
